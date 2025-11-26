@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shraddha - Portfolio</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section: Contains name, photo, and dark mode toggle -->
+    <header>
+        <div class="container header-content">
+            <!-- Professional photo placeholder -->
+            <div class="profile-photo">
+                <img src="Shraddha pic2.jpg" alt="Shraddha's Profile Photo">
+            </div>
+            <!-- Name and title -->
+            <div class="header-text">
+                <h1>Shraddha</h1>
+                <p class="tagline">First Year Engineering Student | Aspiring Developer</p>
+            </div>
+            <!-- Dark/Light mode toggle button -->
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <!-- Bio Section: Short introduction about yourself -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Shraddha, a passionate first-year engineering student with a keen interest in web development 
+                and software engineering. I love learning new technologies and building projects that solve real-world problems. 
+                When I'm not coding, you'll find me exploring new tech trends or collaborating on exciting projects.
+            </p>
+        </section>
+
+        <!-- Skills Section: Display technical skills -->
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <!-- Each skill card -->
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>MySQL</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section: Showcase your work -->
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>
+                        A responsive portfolio website built with HTML, CSS, and JavaScript. Features dark mode toggle 
+                        and modern design principles to showcase my skills and projects.
+                    </p>
+                    <button class="project-link" data-project="Portfolio Website">
+                        View Project <i class="fas fa-external-link-alt"></i>
+                    </button>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <h3>Todo List Application</h3>
+                    <p>
+                        An interactive todo list app with local storage functionality. Users can add, delete, and mark 
+                        tasks as complete. Built to practice DOM manipulation and JavaScript fundamentals.
+                    </p>
+                    <button class="project-link" data-project="Todo List App">
+                        View Project <i class="fas fa-external-link-alt"></i>
+                    </button>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <h3>Calculator App</h3>
+                    <p>
+                        A functional calculator application with a clean interface. Performs basic arithmetic operations 
+                        and demonstrates my understanding of JavaScript logic and event handling.
+                    </p>
+                    <button class="project-link" data-project="Calculator App">
+                        View Project <i class="fas fa-external-link-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section: Social links and email -->
+        <section id="contact" class="section">
+            <h2>Get In Touch</h2>
+            <p class="contact-intro">I'd love to hear from you! Feel free to reach out through any of these platforms:</p>
+            <div class="contact-links">
+                <!-- Email -->
+                <a href="mailto:shraddha@example.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>shraddha@example.com</span>
+                </a>
+                <!-- GitHub -->
+                <a href="https://github.com/shraddha" target="_blank" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <span>github.com/shraddha</span>
+                </a>
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com/in/shraddha" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin"></i>
+                    <span>linkedin.com/in/shraddha</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Shraddha. Built with <i class="fas fa-heart"></i> and code.</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
